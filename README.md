@@ -14,6 +14,19 @@ The application provides a dashboard for managing student records, searching and
 - **REST API Integration:** Backend communication through REST endpoints.
 - **MySQL Integration:** Persistent student record storage.
 
+## Screenshots
+
+The screenshots below show the main areas of the application.
+
+### Dashboard
+![Student Management System dashboard](ScreenShots/Screenshot%202026-12-11%20185702.png)
+
+### Student Registration
+![Student registration form](ScreenShots/Screenshot%202026-12-11%20185719.png)
+
+### Student Directory
+![Enrolled students table](ScreenShots/Screenshot%202026-12-11%20185732.png)
+
 ## Technology Stack
 
 | Component | Technology |
