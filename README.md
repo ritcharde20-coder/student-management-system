@@ -89,6 +89,16 @@ On macOS or Linux:
 ./mvnw spring-boot:run
 ```
 
+### Optional: Load fictional demo records
+
+After the application has started at least once and the `students` table exists, you can run the optional SQL script in MySQL Workbench or the MySQL command line:
+
+```sql
+SOURCE docs/sample-students.sql;
+```
+
+The script inserts six fictional demonstration records. It is optional and is not run automatically by the application.
+
 ### 5. Open the application
 
 When the application has started, visit:
