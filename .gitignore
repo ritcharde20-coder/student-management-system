@@ -1,0 +1,11 @@
+﻿/target/
+.vscode/
+.idea/
+*.log
+.DS_Store
+
+application-local.properties
+
+application-local.properties
+
+application-local.properties
