@@ -1,22 +1,22 @@
 # Student Management System
 
-A full-stack Student Management System built with **Java, Spring Boot, Spring Data JPA, MySQL, HTML, CSS, and JavaScript**.
+A full-stack web application for managing student records, built with **Java 25, Spring Boot, Spring Data JPA, MySQL, HTML, CSS, and JavaScript**.
 
-The application provides a dashboard for managing student records, searching and filtering students, and viewing database statistics.
+The system provides a web interface for registering students, viewing and managing records, searching and filtering the student list, and reviewing dashboard statistics. It demonstrates a practical full-stack workflow, from browser-based interaction to database persistence.
 
 ## Features
 
-- **Student Management:** Create, read, update, and delete student records.
-- **Student Registration:** Register students with personal and course information.
-- **Search & Filtering:** Search student records and filter displayed results.
+- **Student CRUD:** Create, view, update, and delete student records.
+- **Student Registration:** Capture student and course information through a registration form.
+- **Search and Filtering:** Find student records and narrow the displayed results.
 - **Dashboard:** View student statistics and summary information.
-- **Server-side Validation:** Validate incoming data using Jakarta Bean Validation.
-- **REST API Integration:** Backend communication through REST endpoints.
-- **MySQL Integration:** Persistent student record storage.
+- **Server-side Validation:** Validate submitted data with Jakarta Bean Validation.
+- **REST-based Backend:** Handle frontend requests through Spring web endpoints.
+- **Database Persistence:** Store student records in MySQL using Spring Data JPA.
 
 ## Screenshots
 
-The screenshots below show the main areas of the application.
+The screenshots below show the main application screens.
 
 ### Dashboard
 ![Student Management System dashboard](ScreenShots/Screenshot%202026-12-11%20185702.png)
@@ -25,94 +25,103 @@ The screenshots below show the main areas of the application.
 ![Student registration form](ScreenShots/Screenshot%202026-12-11%20185719.png)
 
 ### Student Directory
-![Enrolled students table](ScreenShots/Screenshot%202026-12-11%20185732.png)
+![Student directory table](ScreenShots/Screenshot%202026-12-11%20185732.png)
 
 ## Technology Stack
 
-| Component | Technology |
+| Area | Technology |
 |---|---|
-| Backend | Java, Spring Boot |
-| ORM | Spring Data JPA |
+| Language | Java 25 |
+| Backend | Spring Boot |
+| Data access | Spring Data JPA / Hibernate |
 | Validation | Jakarta Bean Validation |
 | Database | MySQL |
 | Frontend | HTML5, CSS3, JavaScript |
-| Build Tool | Maven |
-| API | REST API |
+| Build tool | Maven (Maven Wrapper) |
+| Web communication | REST |
+
+## Getting Started
+
+### Prerequisites
+
+- JDK 25
+- MySQL Server
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ritcharde20-coder/student-management-system.git
+cd student-management-system
+```
+
+### 2. Create the database
+
+In MySQL, create the database:
+
+```sql
+CREATE DATABASE student_management_db;
+```
+
+### 3. Configure the database connection
+
+Open `src/main/resources/application.properties` and check the datasource settings:
+
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/student_management_db
+spring.datasource.username=YOUR_MYSQL_USERNAME
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+```
+
+Replace the username and password placeholders with your local MySQL credentials. Keep private credentials out of Git commits.
+
+### 4. Run the application
+
+On Windows PowerShell:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+On macOS or Linux:
+
+```bash
+./mvnw spring-boot:run
+```
+
+### 5. Open the application
+
+When the application has started, visit:
+
+```
+http://localhost:8080
+```
 
 ## Project Structure
 
 ```text
 student-management-system/
 ├── src/
-│   └── main/
-│       ├── java/
-│       └── resources/
-├── .mvn/
-├── pom.xml
+│   ├── main/
+│   │   ├── java/                 # Spring Boot application source
+│   │   └── resources/            # Configuration and frontend resources
+│   └── test/                     # Test source
+├── .mvn/                         # Maven Wrapper configuration
 ├── mvnw
 ├── mvnw.cmd
-├── README.md
-└── .gitignore
+├── pom.xml
+└── README.md
 ```
 
-## Prerequisites
+## Possible Future Enhancements
 
-Before running the application, ensure you have:
-
-- Java Development Kit (JDK)
-- MySQL Server
-- Git
-- A code editor or IDE
-
-## Running Locally
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Open the project directory
-
-```bash
-cd student-management-system
-```
-
-### 3. Configure MySQL
-
-Create your database in MySQL and configure the database connection in:
-
-`src/main/resources/application.properties`
-
-Add your database connection details using your local MySQL credentials.
-
-### 4. Run the application
-
-On Windows:
-
-```powershell
-.\mvnw.cmd spring-boot:run
-```
-
-### 5. Open the application
-
-Visit:
-
-```text
-http://localhost:8080
-```
-
-## Future Improvements
-
-- User authentication and authorization.
-- Role-based access control.
-- Deployment to a cloud hosting platform.
-- Automated testing.
+- User authentication and role-based access control.
+- Automated unit and integration test coverage.
+- Cloud deployment.
 
 ## Author
 
-**Otieno Ritchards**
-
+**Otieno Ritchards**  
 Computer Science Student | Java Developer
 
 - GitHub: [ritcharde20-coder](https://github.com/ritcharde20-coder)
@@ -120,4 +129,4 @@ Computer Science Student | Java Developer
 
 ---
 
-*Developed as a practical full-stack software development project.*
+*Built as a practical full-stack software development project.*
